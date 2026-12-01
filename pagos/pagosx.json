@@ -1,0 +1,62 @@
+{
+  "datos": {
+    "version": 1,
+    "titulo": "optiMAX PRO: 49 USDT o 590 Bs",
+    "metodos": [
+      {
+        "titulo": "ID de Binance",
+        "destacado": {
+          "etiqueta": "ID de Binance",
+          "valor": "211223373"
+        },
+        "monto": "49 USDT",
+        "datos": [
+          {
+            "etiqueta": "Nombre",
+            "valor": "GMSoftware",
+            "copiar": false
+          }
+        ],
+        "nota": "En la app de Binance: Activos → USDT → Enviar → Enviar a usuario de Binance. Pegá el ID y enviá 49 USDT.",
+        "aviso": ""
+      },
+      {
+        "titulo": "USDT (BEP-20)",
+        "qr": "usdt_bep20.png",
+        "sha256": "d2c271d2c9036ba43aad1219c59cd466ebbab5e9c56979b0cc26772606a4b7dd",
+        "monto": "49 USDT",
+        "datos": [
+          {
+            "etiqueta": "Red",
+            "valor": "BNB Smart Chain (BEP-20)",
+            "copiar": false
+          },
+          {
+            "etiqueta": "Dirección",
+            "valor": "0xb4cd33650f254214ed24188ed087f6848add00d1",
+            "copiar": true
+          }
+        ],
+        "nota": "Desde cualquier billetera o exchange: Binance, MEXC, Bybit, etc.",
+        "aviso": "Enviá solo USDT por la red BNB Smart Chain (BEP-20). Por otra red el pago se pierde."
+      },
+      {
+        "titulo": "QR Bolivia (Bs)",
+        "qr": "qr_bolivia.png",
+        "sha256": "765481208db4d7881f7d181c37435def4bcf7faa876e1fb8f207e9c1722e5d08",
+        "monto": "590 Bs",
+        "datos": [
+          {
+            "etiqueta": "Concepto",
+            "valor": "optiMAX",
+            "copiar": false
+          }
+        ],
+        "nota": "Escaneá el QR con la app del banco. El monto ya viene cargado.",
+        "aviso": "",
+        "vence": "2028-10-27"
+      }
+    ]
+  },
+  "firma": "+dND72b2T8z5nCRhBOdRjusxNTn5rf3xknTsBgy5huJ7MZOOPKpolj5Vg43pbLIK/oYcMDpP/GaUMU1v5SryAg=="
+}
