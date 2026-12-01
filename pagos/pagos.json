@@ -56,8 +56,13 @@
         "nota": "Escaneá el QR con la app del banco. El monto ya viene cargado.",
         "aviso": "",
         "vence": "2028-10-27"
+      },
+      {
+        "titulo": "Tarjeta",
+        "tipo": "polar",
+        "url": "https://agente-whatsapp-production-7a8e.up.railway.app"
       }
     ]
   },
-  "firma": "AlgIQ98Kvo/luP5Y8MhTx9zj8HszwkEiLSPvMbu7xEJwcadv2OfCNv+CMJ305TqyRp8HW8VTNhPEb+9WzfsxDw=="
+  "firma": "3vLXtytnbWy88ZBkHxt3s95/JDJwRxV+z5JLJxm/QHFf8mkVgyJnFTaE+GpctRoFE/P3JiDB8sIZqIe675+WBQ=="
 }
